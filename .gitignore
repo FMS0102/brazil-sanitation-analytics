@@ -1,0 +1,18 @@
+# Ambiente virtual Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Arquivos pesados / brutos locais
+*.xlsx
+*.xls
+src/api/sni/data/database/
+
+# Credenciais e variáveis de ambiente
+.env
+*.json
+
+# Arquivos temporários do sistema / editor
+.DS_Store
+.vscode/

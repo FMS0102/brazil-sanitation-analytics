@@ -1,0 +1,14 @@
+.
+├── requirements.txt
+├── src
+│   ├── api
+│   │   └── sni
+│   │       ├── consultaSni.py
+│   │       ├── data
+│   │       │   └── database
+│   │       └── sql
+│   │           └── relatorio_saneamento.sql
+│   └── etl_saneamento.py
+└── tree.txt
+
+7 directories, 5 files
